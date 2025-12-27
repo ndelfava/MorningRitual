@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		195B50A72EFC5B2600DA0129 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 195B508D2EFC5B2400DA0129 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 195B50942EFC5B2400DA0129;
+			remoteInfo = MorningRitual;
+		};
+		195B50B12EFC5B2600DA0129 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 195B508D2EFC5B2400DA0129 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 195B50942EFC5B2400DA0129;
+			remoteInfo = MorningRitual;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		195B50952EFC5B2400DA0129 /* MorningRitual.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MorningRitual.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		195B50A62EFC5B2600DA0129 /* MorningRitualTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MorningRitualTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		195B50B02EFC5B2600DA0129 /* MorningRitualUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MorningRitualUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		195B50972EFC5B2400DA0129 /* MorningRitual */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MorningRitual;
+			sourceTree = "<group>";
+		};
+		195B50A92EFC5B2600DA0129 /* MorningRitualTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MorningRitualTests;
+			sourceTree = "<group>";
+		};
+		195B50B32EFC5B2600DA0129 /* MorningRitualUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MorningRitualUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		195B50922EFC5B2400DA0129 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		195B50A32EFC5B2600DA0129 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		195B50AD2EFC5B2600DA0129 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		195B508C2EFC5B2400DA0129 = {
+			isa = PBXGroup;
+			children = (
+				195B50972EFC5B2400DA0129 /* MorningRitual */,
+				195B50A92EFC5B2600DA0129 /* MorningRitualTests */,
+				195B50B32EFC5B2600DA0129 /* MorningRitualUITests */,
+				195B50962EFC5B2400DA0129 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		195B50962EFC5B2400DA0129 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				195B50952EFC5B2400DA0129 /* MorningRitual.app */,
+				195B50A62EFC5B2600DA0129 /* MorningRitualTests.xctest */,
+				195B50B02EFC5B2600DA0129 /* MorningRitualUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		195B50942EFC5B2400DA0129 /* MorningRitual */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 195B50BA2EFC5B2600DA0129 /* Build configuration list for PBXNativeTarget "MorningRitual" */;
+			buildPhases = (
+				195B50912EFC5B2400DA0129 /* Sources */,
+				195B50922EFC5B2400DA0129 /* Frameworks */,
+				195B50932EFC5B2400DA0129 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				195B50972EFC5B2400DA0129 /* MorningRitual */,
+			);
+			name = MorningRitual;
+			packageProductDependencies = (
+			);
+			productName = MorningRitual;
+			productReference = 195B50952EFC5B2400DA0129 /* MorningRitual.app */;
+			productType = "com.apple.product-type.application";
+		};
+		195B50A52EFC5B2600DA0129 /* MorningRitualTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 195B50BD2EFC5B2600DA0129 /* Build configuration list for PBXNativeTarget "MorningRitualTests" */;
+			buildPhases = (
+				195B50A22EFC5B2600DA0129 /* Sources */,
+				195B50A32EFC5B2600DA0129 /* Frameworks */,
+				195B50A42EFC5B2600DA0129 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				195B50A82EFC5B2600DA0129 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				195B50A92EFC5B2600DA0129 /* MorningRitualTests */,
+			);
+			name = MorningRitualTests;
+			packageProductDependencies = (
+			);
+			productName = MorningRitualTests;
+			productReference = 195B50A62EFC5B2600DA0129 /* MorningRitualTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		195B50AF2EFC5B2600DA0129 /* MorningRitualUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 195B50C02EFC5B2600DA0129 /* Build configuration list for PBXNativeTarget "MorningRitualUITests" */;
+			buildPhases = (
+				195B50AC2EFC5B2600DA0129 /* Sources */,
+				195B50AD2EFC5B2600DA0129 /* Frameworks */,
+				195B50AE2EFC5B2600DA0129 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				195B50B22EFC5B2600DA0129 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				195B50B32EFC5B2600DA0129 /* MorningRitualUITests */,
+			);
+			name = MorningRitualUITests;
+			packageProductDependencies = (
+			);
+			productName = MorningRitualUITests;
+			productReference = 195B50B02EFC5B2600DA0129 /* MorningRitualUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		195B508D2EFC5B2400DA0129 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					195B50942EFC5B2400DA0129 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					195B50A52EFC5B2600DA0129 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 195B50942EFC5B2400DA0129;
+					};
+					195B50AF2EFC5B2600DA0129 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 195B50942EFC5B2400DA0129;
+					};
+				};
+			};
+			buildConfigurationList = 195B50902EFC5B2400DA0129 /* Build configuration list for PBXProject "MorningRitual" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 195B508C2EFC5B2400DA0129;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 195B50962EFC5B2400DA0129 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				195B50942EFC5B2400DA0129 /* MorningRitual */,
+				195B50A52EFC5B2600DA0129 /* MorningRitualTests */,
+				195B50AF2EFC5B2600DA0129 /* MorningRitualUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		195B50932EFC5B2400DA0129 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		195B50A42EFC5B2600DA0129 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		195B50AE2EFC5B2600DA0129 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		195B50912EFC5B2400DA0129 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		195B50A22EFC5B2600DA0129 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		195B50AC2EFC5B2600DA0129 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		195B50A82EFC5B2600DA0129 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 195B50942EFC5B2400DA0129 /* MorningRitual */;
+			targetProxy = 195B50A72EFC5B2600DA0129 /* PBXContainerItemProxy */;
+		};
+		195B50B22EFC5B2600DA0129 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 195B50942EFC5B2400DA0129 /* MorningRitual */;
+			targetProxy = 195B50B12EFC5B2600DA0129 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		195B50B82EFC5B2600DA0129 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		195B50B92EFC5B2600DA0129 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		195B50BB2EFC5B2600DA0129 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MorningRitual/MorningRitual.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MorningRitual/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = OpCV.MorningRitual;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		195B50BC2EFC5B2600DA0129 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MorningRitual/MorningRitual.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MorningRitual/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = OpCV.MorningRitual;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		195B50BE2EFC5B2600DA0129 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = OpCV.MorningRitualTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MorningRitual.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MorningRitual";
+			};
+			name = Debug;
+		};
+		195B50BF2EFC5B2600DA0129 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = OpCV.MorningRitualTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MorningRitual.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MorningRitual";
+			};
+			name = Release;
+		};
+		195B50C12EFC5B2600DA0129 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = OpCV.MorningRitualUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = MorningRitual;
+			};
+			name = Debug;
+		};
+		195B50C22EFC5B2600DA0129 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = OpCV.MorningRitualUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = MorningRitual;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		195B50902EFC5B2400DA0129 /* Build configuration list for PBXProject "MorningRitual" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				195B50B82EFC5B2600DA0129 /* Debug */,
+				195B50B92EFC5B2600DA0129 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		195B50BA2EFC5B2600DA0129 /* Build configuration list for PBXNativeTarget "MorningRitual" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				195B50BB2EFC5B2600DA0129 /* Debug */,
+				195B50BC2EFC5B2600DA0129 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		195B50BD2EFC5B2600DA0129 /* Build configuration list for PBXNativeTarget "MorningRitualTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				195B50BE2EFC5B2600DA0129 /* Debug */,
+				195B50BF2EFC5B2600DA0129 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		195B50C02EFC5B2600DA0129 /* Build configuration list for PBXNativeTarget "MorningRitualUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				195B50C12EFC5B2600DA0129 /* Debug */,
+				195B50C22EFC5B2600DA0129 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 195B508D2EFC5B2400DA0129 /* Project object */;
+}
