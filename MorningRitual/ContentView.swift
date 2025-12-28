@@ -1,14 +1,21 @@
 import SwiftUI
 
 struct ContentView: View {
+    @AppStorage("last_active_date") private var lastActiveDate: Double = Date().timeIntervalSince1970
+    
+
     @FocusState private var isInputActive: Bool
     @StateObject private var photoFetcher = PhotoFetcher()
     
     // UI State
     @State private var showSidebar = false
     @State private var showManager = false
+    @State private var reflectionSubmitted = false
+
     
     // Content State
+    @State private var selectedEntry: DailyEntry?
+    @State private var showEntryDetail = false
     @State private var gratitude = ""
     @State private var quickQuote = ""
     @State private var newTodoTitle = ""
@@ -55,10 +62,17 @@ struct ContentView: View {
             }
             .frame(width: 1000, height: 750)
         }
-        .onAppear(perform: loadData)
+        .onAppear {
+            handleDayRolloverIfNeeded()
+            loadData()
+        }
+
         .task { await photoFetcher.fetchRandomPhoto() }
         .sheet(isPresented: $showManager) {
             ManagerView(isPresented: $showManager)
+        }
+        .sheet(item: $selectedEntry) { entry in
+            EntryDetailView(entry: entry)
         }
     }
 
@@ -113,15 +127,26 @@ struct ContentView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 20) {
                     ForEach(history) { entry in
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(entry.dateString)
-                                .font(.system(size: 14, weight: .semibold))
-                            Text("\(entry.completedTasks.count) tasks completed")
-                                .font(.system(size: 11))
-                                .opacity(0.6)
+                        Button {
+                            selectedEntry = entry
+                            showEntryDetail = true
+                        } label: {
+                            VStack(alignment: .leading, spacing: 6) {
+                                Text(entry.dateString)
+                                    .font(.system(size: 13, weight: .semibold))
+
+                                Text("\(entry.completedTasks.count) / \(entry.completedTasks.count + entry.pendingTasks.count) tasks completed")
+                                    .font(.system(size: 11))
+                                    .opacity(0.6)
+                            }
+                            .padding(10)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .background(.ultraThinMaterial.opacity(0.4))
+                            .cornerRadius(10)
                         }
-                        .padding(.leading)
+                        .buttonStyle(.plain)
                     }
+
                 }
                 .padding(.top, 20)
             }
@@ -159,6 +184,16 @@ struct ContentView: View {
                 .cornerRadius(10)
                 .tint(.white)
                 .focused($isInputActive)
+            Button {
+                submitReflection()
+            } label: {
+                Text(reflectionSubmitted ? "Reflection Submitted" : "Submit Reflection")
+                    .font(.caption)
+                    .foregroundColor(reflectionSubmitted ? .green : .white)
+            }
+            .buttonStyle(.bordered)
+            .disabled(reflectionSubmitted)
+
         }
         .frame(maxWidth: .infinity)
     }
@@ -258,7 +293,7 @@ struct ContentView: View {
     func archiveAndStartDay() {
         let entry = DailyEntry(
             date: Date(),
-            gratitude: gratitude,
+            reflection: gratitude,
             completedTasks: todos.filter { $0.isCompleted }.map { $0.title },
             pendingTasks: todos.filter { !$0.isCompleted }.map { $0.title }
         )
@@ -271,6 +306,30 @@ struct ContentView: View {
 
         NSApplication.shared.terminate(nil)
     }
+    
+    func handleDayRolloverIfNeeded() {
+        reflectionSubmitted = false
+
+        let lastDate = Date(timeIntervalSince1970: lastActiveDate)
+
+        guard isNewDay(lastDate: lastDate) else { return }
+
+        archiveDayAutomatically()
+        todos = []
+        gratitude = ""
+
+        saveTodos()
+        lastActiveDate = Date().timeIntervalSince1970
+    }
+    
+    func submitReflection() {
+        reflectionSubmitted = true
+
+        // Optional: save immediately
+        UserDefaults.standard.set(gratitude, forKey: "today_reflection")
+    }
+
+
 
     func addTodo() {
         guard !newTodoTitle.isEmpty else { return }
@@ -301,6 +360,27 @@ struct ContentView: View {
             UserDefaults.standard.set(encoded, forKey: "user_todos")
         }
     }
+    
+    func isNewDay(lastDate: Date) -> Bool {
+        !Calendar.current.isDateInToday(lastDate)
+    }
+    
+    func archiveDayAutomatically() {
+        let entry = DailyEntry(
+            date: Calendar.current.date(byAdding: .day, value: -1, to: Date()) ?? Date(),
+            reflection: gratitude,
+            completedTasks: todos.filter { $0.isCompleted }.map { $0.title },
+            pendingTasks: todos.filter { !$0.isCompleted }.map { $0.title }
+        )
+
+        history.insert(entry, at: 0)
+
+        if let encoded = try? JSONEncoder().encode(history) {
+            UserDefaults.standard.set(encoded, forKey: "ritual_history")
+        }
+    }
+
+
 
     func loadData() {
         if let data = UserDefaults.standard.data(forKey: "user_todos"),
@@ -321,10 +401,16 @@ struct ContentView: View {
 }
 struct TodoItem: Identifiable, Codable { var id = UUID(); var title: String; var isCompleted: Bool = false }
 struct QuoteItem: Identifiable, Codable { var id = UUID(); var text: String }
-struct DailyEntry: Identifiable, Codable
-{ var id = UUID();
-    var date: Date;
-    var gratitude: String;
-    var completedTasks: [String];
-    var pendingTasks: [String];
-    var dateString: String { let formatter = DateFormatter(); formatter.dateFormat = "d MMM ''yy"; return formatter.string(from: date) } }
+struct DailyEntry: Identifiable, Codable {
+    var id = UUID()
+    var date: Date
+    var reflection: String
+    var completedTasks: [String]
+    var pendingTasks: [String]
+
+    var dateString: String {
+        let formatter = DateFormatter()
+        formatter.dateStyle = .medium
+        return formatter.string(from: date)
+    }
+}
