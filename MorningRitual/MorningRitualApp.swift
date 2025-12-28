@@ -5,24 +5,21 @@ struct MorningRitualApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
-                .onAppear {
-                    if let window = NSApplication.shared.windows.first {
-                        // This allows the content to flow all the way to the top edge
-                        window.titlebarAppearsTransparent = true
-                        window.titleVisibility = .hidden
-                        
-                        // This removes the line by treating the whole window as one "Full Size" content area
-                        window.styleMask.insert(.fullSizeContentView)
-                        
-                        // This removes the standard "Titlebar" behavior entirely
-                        window.isMovableByWindowBackground = true
-                        
-                        // Ensure the background color doesn't leak through
-                        window.backgroundColor = .clear
-                    }
+            // Inside MorningRitualApp.swift
+            .onAppear {
+                if let window = NSApplication.shared.windows.first {
+                    window.backgroundColor = .clear // Remove default window color
+                    window.isOpaque = false // Allow transparency
+                    window.styleMask.insert(.fullSizeContentView) // Use every pixel
+                    
+                    // This removes the "Separator" line that can cause gaps
+                    window.titlebarAppearsTransparent = true
+                    window.titleVisibility = .hidden
                 }
+            }
         }
         .windowStyle(.hiddenTitleBar)
         .windowResizability(.contentSize)
+        // Inside MorningRitualApp.swift
     }
 }
